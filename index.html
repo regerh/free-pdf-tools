@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>무료 PDF·문서 툴 모음 | 가입 없이 쓰는 공짜문서</title>
+<meta name="description" content="PDF 병합·분할·압축·변환부터 전자서명까지 — 가입 없이, 계속 무료로 쓸 수 있는 PDF·문서 툴만 카테고리별로 정리했습니다.">
+<meta name="keywords" content="무료 PDF 툴, PDF 변환 무료, PDF 병합, PDF 압축, 전자서명 무료, 가입없는 문서 툴">
+<link rel="canonical" href="https://freedoctools.vercel.app/">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="공짜문서">
+<meta property="og:title" content="무료 PDF·문서 툴 모음 | 가입 없이 쓰는 공짜문서">
+<meta property="og:description" content="PDF 병합·분할·압축·변환부터 전자서명까지 — 가입 없이, 계속 무료로 쓸 수 있는 PDF·문서 툴만 정리했습니다.">
+<meta property="og:url" content="https://freedoctools.vercel.app/">
+<meta property="og:locale" content="ko_KR">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="무료 PDF·문서 툴 모음 | 공짜문서">
+<meta name="twitter:description" content="가입 없이, 계속 무료로 쓸 수 있는 PDF·문서 툴을 정리했습니다.">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "무료 PDF·문서 툴 모음",
+  "description": "가입 없이, 계속 무료로 쓸 수 있는 PDF·문서 툴 디렉토리",
+  "url": "https://freedoctools.vercel.app/",
+  "inLanguage": "ko",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "공짜문서",
+    "url": "https://freedoctools.vercel.app/"
+  }
+}
+</script>
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5252670380396407" crossorigin="anonymous"></script>
+<!-- Search Console: 이 사이트 전용 코드로 교체 필요 -->
+<meta name="google-site-verification" content="REPLACE_WITH_THIS_DOMAIN_VERIFICATION_CODE" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0F1A;
+    --panel:rgba(255,255,255,0.055);
+    --panel-hi:rgba(255,255,255,0.09);
+    --ink:#EAEEF6;
+    --ink-dim:#9AA3BD;
+    --violet:#5B8DEF;
+    --violet-dim:rgba(91,141,239,0.45);
+    --cyan:#38BDF8;
+    --line:rgba(255,255,255,0.14);
+    --glass-shadow:0 8px 32px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Sora','Noto Sans KR', sans-serif;
+    -webkit-font-smoothing:antialiased;
+    position:relative;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background:
+      radial-gradient(38% 30% at 12% 8%, rgba(91,141,239,.5), transparent 70%),
+      radial-gradient(42% 34% at 88% 18%, rgba(56,189,248,.38), transparent 70%),
+      radial-gradient(50% 40% at 50% 92%, rgba(120,100,255,.26), transparent 70%),
+      radial-gradient(60% 50% at 70% 60%, rgba(80,200,255,.2), transparent 70%),
+      var(--bg);
+  }
+  a{color:inherit;}
+
+  header{
+    padding:70px 24px 40px;
+    max-width:1080px;
+    margin:0 auto;
+    text-align:center;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--cyan);
+    margin-bottom:18px;
+  }
+  h1{
+    font-family:'Sora','Noto Sans KR', sans-serif;
+    font-weight:800;
+    font-size:clamp(32px, 5.6vw, 56px);
+    line-height:1.08;
+    margin:0 0 18px;
+    letter-spacing:-0.02em;
+  }
+  h1 span{
+    background:linear-gradient(90deg, var(--violet), var(--cyan));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  header p.sub{
+    color:var(--ink-dim);
+    font-size:16.5px;
+    max-width:520px;
+    margin:0 auto 30px;
+    line-height:1.65;
+  }
+  .criteria{
+    display:inline-flex;
+    gap:16px;
+    flex-wrap:wrap;
+    justify-content:center;
+    font-family:'JetBrains Mono', monospace;
+    font-size:11.5px;
+    color:var(--ink-dim);
+    margin-bottom:36px;
+  }
+  .criteria span{
+    display:flex; align-items:center; gap:6px;
+  }
+  .criteria span::before{
+    content:"✓";
+    color:var(--cyan);
+  }
+
+  .toolbelt{
+    max-width:600px;
+    margin:0 auto;
+    background:var(--panel);
+    backdrop-filter:blur(18px) saturate(160%);
+    -webkit-backdrop-filter:blur(18px) saturate(160%);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:2px;
+    position:relative;
+    box-shadow:var(--glass-shadow);
+  }
+  .toolbelt::before{
+    content:"⌕";
+    position:absolute;
+    left:18px; top:50%; transform:translateY(-50%);
+    color:var(--ink-dim);
+    font-size:18px;
+  }
+  #search{
+    width:100%;
+    background:transparent;
+    border:none;
+    outline:none;
+    color:var(--ink);
+    font-family:'Sora','Noto Sans KR', sans-serif;
+    font-size:15px;
+    padding:15px 16px 15px 44px;
+  }
+  #search::placeholder{color:var(--ink-dim);}
+
+  nav.drawers{
+    max-width:1080px;
+    margin:34px auto 0;
+    padding:0 24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    justify-content:center;
+  }
+  .drawer-tab{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12.5px;
+    color:var(--ink-dim);
+    background:var(--panel);
+    backdrop-filter:blur(14px) saturate(160%);
+    -webkit-backdrop-filter:blur(14px) saturate(160%);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:9px 16px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:7px;
+    transition:all .15s ease;
+  }
+  .drawer-tab:hover{color:var(--ink); border-color:rgba(255,255,255,.3); background:var(--panel-hi);}
+  .drawer-tab.active{
+    color:#0B0D14;
+    background:var(--cyan);
+    border-color:var(--cyan);
+    font-weight:700;
+    box-shadow:0 0 20px rgba(95,240,208,.35);
+  }
+  .drawer-tab .count{opacity:.7; font-size:11px;}
+
+  main{
+    max-width:1080px;
+    margin:0 auto;
+    padding:44px 24px 100px;
+  }
+  .cat-block{margin-bottom:52px;}
+  .cat-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    margin-bottom:18px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  .cat-head h2{
+    font-size:18px;
+    font-weight:700;
+    margin:0;
+  }
+  .cat-head .n{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    color:var(--ink-dim);
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+    gap:14px;
+  }
+  .card{
+    background:var(--panel);
+    backdrop-filter:blur(16px) saturate(160%);
+    -webkit-backdrop-filter:blur(16px) saturate(160%);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:20px 18px;
+    text-decoration:none;
+    display:block;
+    position:relative;
+    overflow:hidden;
+    box-shadow:var(--glass-shadow);
+    transition:transform .18s ease, border-color .18s ease, background .18s ease, box-shadow .18s ease;
+  }
+  .card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,0) 45%);
+    pointer-events:none;
+  }
+  .card:hover{
+    transform:translateY(-4px);
+    border-color:var(--violet-dim);
+    background:var(--panel-hi);
+    box-shadow:0 14px 34px rgba(139,124,246,.22);
+  }
+  .card-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:10px;
+    gap:10px;
+  }
+  .card-title{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    min-width:0;
+  }
+  .icon-wrap{
+    position:relative;
+    width:30px;
+    height:30px;
+    flex-shrink:0;
+  }
+  .icon{
+    width:30px;
+    height:30px;
+    border-radius:8px;
+    background:rgba(255,255,255,.9);
+    padding:4px;
+    object-fit:contain;
+    box-shadow:0 2px 8px rgba(0,0,0,.25);
+    display:block;
+  }
+  .icon-fallback{
+    position:absolute;
+    inset:0;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    background:linear-gradient(135deg, var(--violet), var(--cyan));
+    color:#0B0D14;
+    font-weight:800;
+    font-size:14px;
+    box-shadow:0 2px 8px rgba(0,0,0,.25);
+  }
+  .card h3{
+    font-size:16.5px;
+    margin:0;
+    font-weight:700;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .badge{
+    font-family:'JetBrains Mono', monospace;
+    font-size:10px;
+    letter-spacing:.03em;
+    padding:3px 8px;
+    border-radius:20px;
+    white-space:nowrap;
+    flex-shrink:0;
+    margin-left:8px;
+  }
+  .badge.unlimited{background:rgba(79,227,193,.14); color:var(--cyan);}
+  .badge.credit{background:rgba(139,124,246,.16); color:var(--violet);}
+  .card p{
+    font-size:13.5px;
+    color:var(--ink-dim);
+    line-height:1.6;
+    margin:0;
+  }
+
+  .empty{
+    text-align:center;
+    color:var(--ink-dim);
+    padding:60px 0;
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+  }
+
+  footer{
+    text-align:center;
+    padding:36px 24px 60px;
+    color:var(--ink-dim);
+    font-family:'JetBrains Mono', monospace;
+    font-size:11.5px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important; scroll-behavior:auto !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">FREE PDF, NO SIGNUP NEEDED</div>
+  <h1>가입 없이 바로 쓰는<br><span>무료 PDF·문서</span> 툴</h1>
+  <p class="sub">병합, 분할, 압축, 변환, 전자서명까지 — 워터마크 없이, 결제 없이 실제로 쓸 만한 도구만 골랐습니다.</p>
+  <div class="criteria">
+    <span>워터마크 없음</span>
+    <span>가입 없이 바로 사용</span>
+    <span>브라우저에서 실행</span>
+  </div>
+
+  <div class="toolbelt">
+    <input id="search" type="text" placeholder="필요한 도구를 검색해보세요 (예: 병합, 압축, 전자서명)">
+  </div>
+</header>
+
+<nav class="drawers" id="drawers"></nav>
+
+<main id="main"></main>
+
+<footer>공짜문서 — 무료 조건은 서비스 정책에 따라 바뀔 수 있어요. 변경 발견 시 알려주세요.</footer>
+
+<script>
+const DATA = [
+  {cat:"병합 · 분할", items:[
+    {name:"ILovePDF", url:"https://www.ilovepdf.com", desc:"병합·분할·압축·변환까지 PDF 관련 작업 대부분 처리.", tag:"credit"},
+    {name:"PDF24 Tools", url:"https://tools.pdf24.org", desc:"광고성 유료 유도가 거의 없는 순수 무료 PDF 툴 모음.", tag:"unlimited"},
+    {name:"Sejda", url:"https://www.sejda.com", desc:"병합·분할·페이지 삭제 등 세밀한 PDF 편집이 가능한 웹 툴.", tag:"credit"}
+  ]},
+  {cat:"압축 · 변환", items:[
+    {name:"Smallpdf", url:"https://smallpdf.com", desc:"PDF↔워드·엑셀 변환, 압축 등 실무용 PDF 도구.", tag:"credit"},
+    {name:"CloudConvert", url:"https://cloudconvert.com", desc:"PDF를 포함해 거의 모든 파일 포맷 간 변환. 매일 무료 변환량 제공.", tag:"credit"},
+    {name:"iLovePDF Compress", url:"https://www.ilovepdf.com/compress_pdf", desc:"용량이 큰 PDF를 화질 손실 최소화하며 압축.", tag:"credit"}
+  ]},
+  {cat:"편집 · 주석", items:[
+    {name:"PDFescape", url:"https://www.pdfescape.com", desc:"브라우저에서 텍스트·이미지 삽입, 주석 작업이 가능한 PDF 편집기.", tag:"credit"},
+    {name:"Xodo", url:"https://www.xodo.com", desc:"PDF 읽기·주석·서명을 지원하는 무료 뷰어 겸 편집기.", tag:"unlimited"},
+    {name:"Google Docs", url:"https://docs.google.com", desc:"PDF를 업로드해 문서로 변환 후 편집 가능. 완전 무료.", tag:"unlimited"}
+  ]},
+  {cat:"전자서명", items:[
+    {name:"DocuSign (무료 플랜)", url:"https://www.docusign.com", desc:"월 3건까지 무료로 전자서명 요청·서명 가능.", tag:"credit"},
+    {name:"HelloSign (Dropbox Sign)", url:"https://www.hellosign.com", desc:"월 3건까지 무료로 전자서명 지원.", tag:"credit"},
+    {name:"Smallpdf eSign", url:"https://smallpdf.com/esign-pdf", desc:"PDF에 바로 전자서명을 추가할 수 있는 무료 기능.", tag:"credit"}
+  ]},
+  {cat:"문서 작성 · 협업", items:[
+    {name:"Google Docs", url:"https://docs.google.com", desc:"문서 작성·공동편집·자동저장까지 완전 무료.", tag:"unlimited"},
+    {name:"Notion", url:"https://www.notion.so", desc:"문서·노트·데이터베이스를 한 곳에서. 개인 용도는 무료 범위 넉넉.", tag:"credit"},
+    {name:"HackMD", url:"https://hackmd.io", desc:"마크다운 기반 실시간 공동 문서 작성 툴.", tag:"credit"}
+  ]},
+  {cat:"OCR · 스캔", items:[
+    {name:"OnlineOCR", url:"https://www.onlineocr.net", desc:"스캔한 이미지·PDF에서 텍스트를 추출하는 무료 OCR 툴.", tag:"credit"},
+    {name:"Adobe Scan", url:"https://www.adobe.com/acrobat/mobile/scanner-app.html", desc:"휴대폰으로 문서를 스캔해 PDF로 변환하는 무료 앱.", tag:"unlimited"}
+  ]}
+];
+
+const drawersEl = document.getElementById('drawers');
+const mainEl = document.getElementById('main');
+const searchEl = document.getElementById('search');
+let activeCat = "전체";
+
+function handleIconError(img){
+  const domain = img.dataset.domain;
+  let tries = parseInt(img.dataset.tries || '0', 10);
+  const sources = [
+    `https://icons.duckduckgo.com/ip3/${domain}.ico`
+  ];
+  if(tries < sources.length){
+    img.dataset.tries = String(tries + 1);
+    img.src = sources[tries];
+  } else {
+    img.style.display = 'none';
+    img.nextElementSibling.style.display = 'flex';
+  }
+}
+
+function allItemsCount(){
+  return DATA.reduce((sum, c) => sum + c.items.length, 0);
+}
+
+function renderDrawers(){
+  const tabs = [{cat:"전체", n: allItemsCount()}].concat(
+    DATA.map(c => ({cat:c.cat, n:c.items.length}))
+  );
+  drawersEl.innerHTML = tabs.map(t => `
+    <div class="drawer-tab ${t.cat===activeCat?'active':''}" data-cat="${t.cat}">
+      ${t.cat} <span class="count">${t.n}</span>
+    </div>
+  `).join('');
+  drawersEl.querySelectorAll('.drawer-tab').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      activeCat = el.dataset.cat;
+      render();
+    });
+  });
+}
+
+function render(){
+  renderDrawers();
+  const q = searchEl.value.trim().toLowerCase();
+  const blocks = DATA
+    .filter(c => activeCat === "전체" || c.cat === activeCat)
+    .map(c => {
+      const items = c.items.filter(it =>
+        !q || it.name.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q)
+      );
+      return {cat:c.cat, items};
+    })
+    .filter(c => c.items.length > 0);
+
+  if(blocks.length === 0){
+    mainEl.innerHTML = `<div class="empty">해당하는 도구를 찾지 못했어요. 다른 키워드로 검색해보세요.</div>`;
+    return;
+  }
+
+  mainEl.innerHTML = blocks.map(c => `
+    <div class="cat-block">
+      <div class="cat-head">
+        <h2>${c.cat}</h2>
+        <span class="n">${c.items.length}개</span>
+      </div>
+      <div class="grid">
+        ${c.items.map(it => `
+          <a class="card" href="${it.url}" target="_blank" rel="noopener noreferrer">
+            <div class="card-top">
+              <div class="card-title">
+                <span class="icon-wrap">
+                  <img class="icon" src="https://www.google.com/s2/favicons?sz=128&domain=${new URL(it.url).hostname}" data-domain="${new URL(it.url).hostname}" data-tries="0" alt="${it.name} 로고" loading="lazy" onerror="handleIconError(this)">
+                  <span class="icon-fallback">${it.name.trim().charAt(0).toUpperCase()}</span>
+                </span>
+                <h3>${it.name}</h3>
+              </div>
+              <span class="badge ${it.tag}">${it.tag==='unlimited' ? '완전 무료' : '무료 플랜 있음'}</span>
+            </div>
+            <p>${it.desc}</p>
+          </a>
+        `).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+searchEl.addEventListener('input', render);
+render();
+</script>
+
+</body>
+</html>
